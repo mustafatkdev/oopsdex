@@ -89,6 +89,12 @@
   "SQLSTATE[42S22]: Column not found: 1054 Unknown column 'price' in 'field list'",
   "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin",
   "django.urls.exceptions.NoReverseMatch: Reverse for 'detail' not found.",
-  "PHP Parse error: syntax error, unexpected token \"}\""
+  "PHP Parse error: syntax error, unexpected token \"}\"",
+  "java.util.ConcurrentModificationException",
+  "java.net.UnknownHostException: api.example.com",
+  "panic: send on closed channel",
+  "ORA-00942: table or view does not exist",
+  "E: Unable to locate package nodejs",
+  "zlib.error: Error -3 while decompressing data: incorrect header check"
  ]
 }
