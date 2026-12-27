@@ -52,6 +52,7 @@ func TestExplainRealLogs(t *testing.T) {
 		{"php/laravel/vite-manifest-not-found", 0}, // Laravel repeats this one in the trace
 		{"php/laravel/route-not-defined", 3},
 		{"php/laravel/target-class-does-not-exist", 1},
+		{"php/call-on-null", 1},
 	}
 	if len(got) != len(want) {
 		t.Fatalf("got %d findings, want %d: %+v", len(got), len(want), got)
